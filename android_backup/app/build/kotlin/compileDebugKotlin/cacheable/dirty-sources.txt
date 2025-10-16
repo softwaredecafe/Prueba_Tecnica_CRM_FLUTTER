@@ -1,0 +1,1 @@
+/home/alexandersnd/Documentos/pruebaTecnica/mini_crm/android/app/src/main/kotlin/com/example/mini_crm/MainActivity.kt

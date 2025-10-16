@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The INTERNET permission is required for development. Specifically,
+         the Flutter tool needs it to communicate with the running application
+         to allow setting breakpoints, to provide hot reload, etc.
+    -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    
+    <application
+        android:label="mini_crm"
+        android:icon="@mipmap/ic_launcher">
+        
+        <!-- ✅ AGREGAR META-DATA DE FIREBASE -->
+        <meta-data
+            android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+            
+        <!-- ... resto de las activities, intent-filters, etc. ... -->
+    </application>
+</manifest>

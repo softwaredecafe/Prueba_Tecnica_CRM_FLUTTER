@@ -1,0 +1,54 @@
+name: mini_crm
+description: A mini CRM application built with Flutter
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+    
+  
+  # ==============================
+  # STATE MANAGEMENT
+  # ==============================
+  provider: ^6.1.1
+  
+  # ==============================
+  # DATABASE
+  # ==============================
+  # Paquete principal de SQLite.
+  sqflite: ^2.3.2+1
+  # Paquete para que sqflite funcione en plataformas de escritorio (Linux, Windows, macOS).
+  sqflite_common_ffi: ^2.3.2+1
+  share_plus: ^7.2.1
+  # Permite encontrar el directorio de la base de datos en el sistema.
+  path_provider: ^2.1.1
+  
+  # ==============================
+  # AUTH & STORAGE
+  # ==============================
+  # Para almacenar datos simples de forma persistente.
+  shared_preferences: ^2.2.2
+  # Para la autenticación de Google.
+  google_sign_in: ^6.1.5
+  # Para hacer peticiones HTTP.
+  http: ^1.1.0
+  # Para funciones de hashing de contraseñas (SHA256).
+  crypto: ^3.0.3
+  
+  # ==============================
+
+  # UI & DEV TOOLS
+  # ==============================
+  # Herramienta para probar la UI en diferentes dispositivos y orientaciones.
+  device_preview: ^1.1.0
+
+flutter:
+  uses-material-design: true
+
+  

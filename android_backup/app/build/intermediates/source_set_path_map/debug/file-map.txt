@@ -1,0 +1,15 @@
+com.example.mini_crm.app-jetified-play-services-base-18.0.1-0 /home/alexandersnd/.gradle/caches/8.10.2/transforms/0be2f8a35efa7e32ceed466e9c635e16/transformed/jetified-play-services-base-18.0.1/res
+com.example.mini_crm.app-coordinatorlayout-1.0.0-1 /home/alexandersnd/.gradle/caches/8.10.2/transforms/1bc7ea64ff18996061cb959dfd19e6ee/transformed/coordinatorlayout-1.0.0/res
+com.example.mini_crm.app-core-1.2.0-2 /home/alexandersnd/.gradle/caches/8.10.2/transforms/6810603bf7b68189bda9b254b0fb57a1/transformed/core-1.2.0/res
+com.example.mini_crm.app-jetified-play-services-basement-18.2.0-3 /home/alexandersnd/.gradle/caches/8.10.2/transforms/6d938e22a4fd9d0418e196495e9e8e4f/transformed/jetified-play-services-basement-18.2.0/res
+com.example.mini_crm.app-browser-1.4.0-4 /home/alexandersnd/.gradle/caches/8.10.2/transforms/71c4a4cc21022db0ae0024a64b6cc457/transformed/browser-1.4.0/res
+com.example.mini_crm.app-jetified-firebase-common-20.4.2-5 /home/alexandersnd/.gradle/caches/8.10.2/transforms/e3c53798c61c033dd9c37548fa143919/transformed/jetified-firebase-common-20.4.2/res
+com.example.mini_crm.app-jetified-play-services-auth-20.7.0-6 /home/alexandersnd/.gradle/caches/8.10.2/transforms/e9524b7f93b06664b69c065b6aaaab62/transformed/jetified-play-services-auth-20.7.0/res
+com.example.mini_crm.app-pngs-7 /home/alexandersnd/Documentos/pruebaTecnica/mini_crm/android/app/build/generated/res/pngs/debug
+com.example.mini_crm.app-res-8 /home/alexandersnd/Documentos/pruebaTecnica/mini_crm/android/app/build/generated/res/processDebugGoogleServices
+com.example.mini_crm.app-resValues-9 /home/alexandersnd/Documentos/pruebaTecnica/mini_crm/android/app/build/generated/res/resValues/debug
+com.example.mini_crm.app-packageDebugResources-10 /home/alexandersnd/Documentos/pruebaTecnica/mini_crm/android/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.example.mini_crm.app-packageDebugResources-11 /home/alexandersnd/Documentos/pruebaTecnica/mini_crm/android/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.example.mini_crm.app-merged_res-12 /home/alexandersnd/Documentos/pruebaTecnica/mini_crm/android/app/build/intermediates/merged_res/debug
+com.example.mini_crm.app-debug-13 /home/alexandersnd/Documentos/pruebaTecnica/mini_crm/android/app/src/debug/res
+com.example.mini_crm.app-main-14 /home/alexandersnd/Documentos/pruebaTecnica/mini_crm/android/app/src/main/res

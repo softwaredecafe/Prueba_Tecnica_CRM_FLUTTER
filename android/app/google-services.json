@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "190147932317",
+    "project_id": "mini-crm-46699",
+    "storage_bucket": "mini-crm-46699.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190147932317:android:8ea5a224be25e0ab2be474",
+        "android_client_info": {
+          "package_name": "com.example.mini_crm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAknNgaXLHX68TIi4qwhz33weyUETuHqxs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
