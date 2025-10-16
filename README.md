@@ -2,14 +2,6 @@ Mini CRM - Sistema de Gestión de Relaciones con Clientes
 
 <div align="center">
 
-https://img.shields.io/badge/Flutter-3.19-blue?logo=flutter
-
-https://img.shields.io/badge/Dart-3.0-blue?logo=dart
-
-https://img.shields.io/badge/Platform-Android%2520%257C%2520Linux%2520%257C%2520Windows-green
-
-https://img.shields.io/badge/License-MIT-yellow
-
 Sistema CRM móvil y de escritorio desarrollado con Flutter
 
 Gestiona contactos, oportunidades y actividades comerciales en una sola app
@@ -110,7 +102,9 @@ Instalación Rápida
 
 bash
 
-# Clonar el repositoriogit clone https://github.com/tu-usuario/mini-crm.gitcd mini-crm# Instalar dependencias
+# Clonar el repositoriogit clone https://github.com/softwaredecafe/Prueba_Tecnica_CRM_FLUTTER.git
+
+# Instalar dependencias
 
 flutter pub get# Ejecutar en modo desarrollo
 
@@ -275,15 +269,6 @@ Limpieza automática de registros antiguos
 
 ### Configuracion
 <img src="screenshots/configuracion.png" width="200" alt="Dashboard Mini CRM">
-
-</div>
-
-
-DashboardContactosKanbanhttps://via.placeholder.com/200x400/4A90E2/FFFFFF?text=Dashboardhttps://via.placeholder.com/200x400/50E3C2/FFFFFF?text=Contactoshttps://via.placeholder.com/200x400/9013FE/FFFFFF?text=Kanban
-
-
-
-ActividadesLoginConfiguraciónhttps://via.placeholder.com/200x400/B8E986/FFFFFF?text=Actividadeshttps://via.placeholder.com/200x400/D0021B/FFFFFF?text=Loginhttps://via.placeholder.com/200x400/F5A623/FFFFFF?text=Configuraci%C3%B3n
 
 </div>
 
